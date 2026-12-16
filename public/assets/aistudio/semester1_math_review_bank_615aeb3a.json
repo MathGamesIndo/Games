@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Order of Operations & Expanding Expressions",
+    "tier": "Direct",
+    "question": "Evaluate the expression: $-3^2 + 4(2 - 5)^2$",
+    "options": [
+      "$27$",
+      "$-27$",
+      "$45$",
+      "$-45$"
+    ],
+    "explanation": "$-3^2 = -9$, and $4(-3)^2 = 4(9) = 36$. Adding them gives $-9 + 36 = 27$."
+  },
+  {
+    "id": 2,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Order of Operations & Expanding Expressions",
+    "tier": "Direct",
+    "question": "Expand and simplify: $(3x - 4)(2x + 5)$",
+    "options": [
+      "$6x^2 + 7x - 20$",
+      "$6x^2 - 7x - 20$",
+      "$6x^2 + 23x - 20$",
+      "$6x^2 - 20$"
+    ],
+    "explanation": "$6x^2 + 15x - 8x - 20 = 6x^2 + 7x - 20$."
+  },
+  {
+    "id": 3,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Order of Operations & Expanding Expressions",
+    "tier": "Multilayered",
+    "question": "Expand and simplify: $2(x - 3)^2 - (4x^2 - 5x + 1)$",
+    "options": [
+      "$-2x^2 - 7x + 17$",
+      "$-2x^2 - 17x + 17$",
+      "$-2x^2 - 7x + 19$",
+      "$6x^2 - 17x + 17$"
+    ],
+    "explanation": "$2(x^2 - 6x + 9) - 4x^2 + 5x - 1 = (2x^2 - 12x + 18) - 4x^2 + 5x - 1 = -2x^2 - 7x + 17$."
+  },
+  {
+    "id": 4,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Order of Operations & Expanding Expressions",
+    "tier": "Multilayered",
+    "question": "Simplify the expression: $(2x - 1)(x^2 + 3x - 4)$",
+    "options": [
+      "$2x^3 + 5x^2 - 11x + 4$",
+      "$2x^3 + 7x^2 - 5x + 4$",
+      "$2x^3 + 5x^2 - 5x - 4$",
+      "$2x^3 + 6x^2 - 11x + 4$"
+    ],
+    "explanation": "$2x(x^2 + 3x - 4) - 1(x^2 + 3x - 4) = 2x^3 + 6x^2 - 8x - x^2 - 3x + 4 = 2x^3 + 5x^2 - 11x + 4$."
+  },
+  {
+    "id": 5,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Order of Operations & Expanding Expressions",
+    "tier": "Combined Skills",
+    "question": "A rectangular garden has a length of $(3x + 2)$ meters and a width of $(2x - 1)$ meters. Inside the garden, a square fountain with side length $(x - 2)$ meters is built. Which expression represents the remaining area of the garden?",
+    "options": [
+      "$5x^2 + 5x - 6$",
+      "$5x^2 - 3x - 6$",
+      "$5x^2 + 5x + 2$",
+      "$7x^2 - 3x + 2$"
+    ],
+    "explanation": "$\\text{Area}_{\\text{garden}} - \\text{Area}_{\\text{fountain}} = (3x + 2)(2x - 1) - (x - 2)^2 = (6x^2 + x - 2) - (x^2 - 4x + 4) = 5x^2 + 5x - 6$."
+  },
+  {
+    "id": 6,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Factoring Polynomials (All Types)",
+    "tier": "Direct",
+    "question": "Factor completely: $x^2 - 11x + 24$",
+    "options": [
+      "$(x - 3)(x - 8)$",
+      "$(x + 3)(x + 8)$",
+      "$(x - 4)(x - 6)$",
+      "$(x - 12)(x + 2)$"
+    ],
+    "explanation": "Two numbers that multiply to $+24$ and add to $-11$ are $-3$ and $-8$, giving $(x - 3)(x - 8)$."
+  },
+  {
+    "id": 7,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Factoring Polynomials (All Types)",
+    "tier": "Direct",
+    "question": "Factor completely: $4x^2 - 49y^2$",
+    "options": [
+      "$(2x - 7y)(2x + 7y)$",
+      "$(2x - 7y)^2$",
+      "$(4x - 7y)(x + 7y)$",
+      "$(2x - 49y)(2x + y)$"
+    ],
+    "explanation": "Difference of squares: $(2x)^2 - (7y)^2 = (2x - 7y)(2x + 7y)$."
+  },
+  {
+    "id": 8,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Factoring Polynomials (All Types)",
+    "tier": "Multilayered",
+    "question": "Factor completely: $3x^2 - 10x - 8$",
+    "options": [
+      "$(3x + 2)(x - 4)$",
+      "$(3x - 2)(x + 4)$",
+      "$(3x - 4)(x + 2)$",
+      "$(3x + 4)(x - 2)$"
+    ],
+    "explanation": "Split the middle term using factors of $-24$ that add to $-10$ ($-12$ and $+2$): $3x^2 - 12x + 2x - 8 = 3x(x - 4) + 2(x - 4) = (3x + 2)(x - 4)$."
+  },
+  {
+    "id": 9,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Factoring Polynomials (All Types)",
+    "tier": "Multilayered",
+    "question": "Factor by grouping: $2x^3 + 3x^2 - 8x - 12$",
+    "options": [
+      "$(2x + 3)(x - 2)(x + 2)$",
+      "$(2x + 3)(x^2 + 4)$",
+      "$(2x - 3)(x - 2)(x + 2)$",
+      "$(x + 3)(2x^2 - 4)$"
+    ],
+    "explanation": "$x^2(2x + 3) - 4(2x + 3) = (2x + 3)(x^2 - 4) = (2x + 3)(x - 2)(x + 2)$."
+  },
+  {
+    "id": 10,
+    "unit": 1,
+    "unitTitle": "Algebraic Foundations",
+    "topic": "Factoring Polynomials (All Types)",
+    "tier": "Combined Skills",
+    "question": "Factor completely: $5x^3 - 30x^2 + 45x$",
+    "options": [
+      "$5x(x - 3)^2$",
+      "$5x(x - 3)(x + 3)$",
+      "$5(x^2 - 6x + 9)$",
+      "$5x(x - 9)(x + 1)$"
+    ],
+    "explanation": "First factor out the GCF ($5x$): $5x(x^2 - 6x + 9)$. Then factor the perfect square trinomial: $5x(x - 3)^2$."
+  },
+  {
+    "id": 11,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function Basics, Notation & Domain/Range",
+    "tier": "Direct",
+    "question": "Given the function $f(x) = -2x^2 + 5x - 1$, find the value of $f(-3)$.",
+    "options": [
+      "$-34$",
+      "$2$",
+      "$32$",
+      "$-4$"
+    ],
+    "explanation": "$f(-3) = -2(-3)^2 + 5(-3) - 1 = -2(9) - 15 - 1 = -18 - 15 - 1 = -34$."
+  },
+  {
+    "id": 12,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function Basics, Notation & Domain/Range",
+    "tier": "Direct",
+    "question": "Which set of ordered pairs does **not** represent $y$ as a function of $x$?",
+    "options": [
+      "$\\{(2, 5), (-1, 3), (2, -4), (0, 1)\\}$",
+      "$\\{(1, 4), (2, 4), (3, 4), (4, 4)\\}$",
+      "$\\{(-3, 2), (-2, 3), (-1, 4), (0, 5)\\}$",
+      "$\\{(0, 0), (1, 1), (2, 4), (-2, 4)\\}$"
+    ],
+    "explanation": "The input $x = 2$ maps to two different outputs ($5$ and $-4$), violating the definition of a function (and failing the Vertical Line Test)."
+  },
+  {
+    "id": 13,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function Basics, Notation & Domain/Range",
+    "tier": "Multilayered",
+    "question": "A continuous graph of a function $g(x)$ starts at a closed circle at $(-4, 6)$, decreases to a minimum at $(1, -3)$, and ends at an open circle at $(5, 2)$. What are the domain and range of $g(x)$?",
+    "options": [
+      "Domain: $[-4, 5)$, Range: $[-3, 6]$",
+      "Domain: $[-4, 5)$, Range: $(2, 6]$",
+      "Domain: $(-4, 5]$, Range: $[-3, 6]$",
+      "Domain: $[-4, 5]$, Range: $[-3, 2)$"
+    ],
+    "explanation": "The $x$-values span from $-4$ (included, closed circle) to $5$ (excluded, open circle). The lowest $y$-value is the minimum $-3$ (included on the continuous curve) and the highest $y$-value is $6$ (included)."
+  },
+  {
+    "id": 14,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function Basics, Notation & Domain/Range",
+    "tier": "Multilayered",
+    "question": "If $f(x) = 3x - 7$, which expression represents $f(2a + 1) - f(a)$?",
+    "options": [
+      "$3a + 3$",
+      "$3a - 4$",
+      "$3a + 10$",
+      "$6a - 4$"
+    ],
+    "explanation": "$f(2a + 1) = 3(2a + 1) - 7 = 6a - 4$. Subtracting $f(a) = 3a - 7$ gives $(6a - 4) - (3a - 7) = 3a + 3$."
+  },
+  {
+    "id": 15,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function Basics, Notation & Domain/Range",
+    "tier": "Combined Skills",
+    "question": "The function $h(x) = \\frac{x - 3}{x^2 - 5x + 6}$ has restricted values in its domain. Which set represents all real numbers **excluded** from the domain of $h(x)$?",
+    "options": [
+      "$\\{2, 3\\}$",
+      "$\\{3\\}$",
+      "$\\{-2, -3\\}$",
+      "$\\{2\\}$"
+    ],
+    "explanation": "Factoring the denominator gives $x^2 - 5x + 6 = (x - 2)(x - 3)$. Both $x = 2$ and $x = 3$ make the original denominator zero and must be excluded from the domain."
+  },
+  {
+    "id": 16,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Operations & Composition of Functions",
+    "tier": "Direct",
+    "question": "Let $f(x) = 2x + 3$ and $g(x) = x^2 - 4$. Find $(f \\circ g)(3)$, which is $f(g(3))$.",
+    "options": [
+      "$13$",
+      "$77$",
+      "$45$",
+      "$14$"
+    ],
+    "explanation": "First find $g(3) = 3^2 - 4 = 5$. Then substitute into $f$: $f(5) = 2(5) + 3 = 13$."
+  },
+  {
+    "id": 17,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Operations & Composition of Functions",
+    "tier": "Direct",
+    "question": "Given $f(x) = 4x^2 - 3x + 5$ and $g(x) = 2x^2 + 5x - 2$, find $(f - g)(x)$.",
+    "options": [
+      "$2x^2 - 8x + 7$",
+      "$2x^2 + 2x + 3$",
+      "$2x^2 - 8x + 3$",
+      "$6x^2 + 2x + 3$"
+    ],
+    "explanation": "$(4x^2 - 3x + 5) - (2x^2 + 5x - 2) = 4x^2 - 3x + 5 - 2x^2 - 5x + 2 = 2x^2 - 8x + 7$."
+  },
+  {
+    "id": 18,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Operations & Composition of Functions",
+    "tier": "Multilayered",
+    "question": "If $f(x) = 3x - 2$ and $g(x) = x^2 + 1$, find the simplified algebraic rule for $g(f(x))$.",
+    "options": [
+      "$9x^2 - 12x + 5$",
+      "$9x^2 + 5$",
+      "$3x^2 + 1$",
+      "$9x^2 - 6x + 5$"
+    ],
+    "explanation": "$g(f(x)) = (3x - 2)^2 + 1 = (9x^2 - 12x + 4) + 1 = 9x^2 - 12x + 5$."
+  },
+  {
+    "id": 19,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Operations & Composition of Functions",
+    "tier": "Multilayered",
+    "question": "Given the values $g(-1) = 1$, $f(1) = 3$, $f(2) = 0$, and $g(0) = 2$, evaluate $f(g(-1)) - g(f(2))$.",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$5$",
+      "$0$"
+    ],
+    "explanation": "$g(-1) = 1 \\Rightarrow f(1) = 3$. Next, $f(2) = 0 \\Rightarrow g(0) = 2$. Therefore, $3 - 2 = 1$."
+  },
+  {
+    "id": 20,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Operations & Composition of Functions",
+    "tier": "Combined Skills",
+    "question": "Let $f(x) = 2x - 1$ and $g(x) = x^2 - 3x$. For what values of $x$ does $f(g(x)) = 7$?",
+    "options": [
+      "$x = -1$ and $x = 4$",
+      "$x = 1$ and $x = -4$",
+      "$x = 2$ and $x = 3$",
+      "$x = 4$ only"
+    ],
+    "explanation": "$f(g(x)) = 2(x^2 - 3x) - 1 = 2x^2 - 6x - 1$. Setting equal to $7$: $2x^2 - 6x - 8 = 0 \\Rightarrow 2(x - 4)(x + 1) = 0$, giving $x = 4$ and $x = -1$."
+  },
+  {
+    "id": 21,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function & Exponential Transformations",
+    "tier": "Direct",
+    "question": "Which equation represents the graph of $y = f(x)$ after a reflection over the $x$-axis followed by a vertical translation $4$ units down?",
+    "options": [
+      "$y = -f(x) - 4$",
+      "$y = f(-x) - 4$",
+      "$y = -f(x - 4)$",
+      "$y = -f(x) + 4$"
+    ],
+    "explanation": "Reflecting over the $x$-axis negates the output ($-f(x)$), and translating $4$ units down subtracts $4$ outside the function."
+  },
+  {
+    "id": 22,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function & Exponential Transformations",
+    "tier": "Direct",
+    "question": "What is the equation of the horizontal asymptote and the range of the exponential function $y = 3(2)^{x - 1} - 5$?",
+    "options": [
+      "Asymptote: $y = -5$; Range: $y > -5$",
+      "Asymptote: $y = 5$; Range: $y > 5$",
+      "Asymptote: $x = 1$; Range: $y > -5$",
+      "Asymptote: $y = -5$; Range: $y < -5$"
+    ],
+    "explanation": "Because $a = 3 > 0$, the graph lies above its horizontal asymptote $y = k = -5$, giving a range of $y > -5$."
+  },
+  {
+    "id": 23,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function & Exponential Transformations",
+    "tier": "Multilayered",
+    "question": "The point $(6, -2)$ lies on the graph of $y = f(x)$. What are the coordinates of the corresponding point on the graph of $y = -3f\\left(\\frac{1}{2}x\\right) + 4$?",
+    "options": [
+      "$(12, 10)$",
+      "$(3, 10)$",
+      "$(12, -2)$",
+      "$(3, -2)$"
+    ],
+    "explanation": "A factor of $\\frac{1}{2}$ inside $f(\\frac{1}{2}x)$ stretches $x$ horizontally by $2$, so $x_{\\text{new}} = 6 \\times 2 = 12$. For $y$: $y_{\\text{new}} = -3(-2) + 4 = 10$."
+  },
+  {
+    "id": 24,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function & Exponential Transformations",
+    "tier": "Multilayered",
+    "question": "How does the graph of $g(x) = -\\left(\\frac{1}{3}\\right)^{x + 2} + 7$ compare to its parent function $f(x) = \\left(\\frac{1}{3}\\right)^x$?",
+    "options": [
+      "Reflected over the $x$-axis, shifted $2$ units left, and shifted $7$ units up",
+      "Reflected over the $y$-axis, shifted $2$ units right, and shifted $7$ units up",
+      "Reflected over the $x$-axis, shifted $2$ units right, and shifted $7$ units up",
+      "Reflected over the $x$-axis, shifted $2$ units left, and shifted $7$ units down"
+    ],
+    "explanation": "The leading negative reflects over the $x$-axis, $(x + 2)$ shifts $2$ units left, and $+7$ shifts $7$ units up."
+  },
+  {
+    "id": 25,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Function & Exponential Transformations",
+    "tier": "Combined Skills",
+    "question": "An exponential function $g(x) = a \\cdot 2^{x - h} + k$ is formed by taking $f(x) = 2^x$, vertically stretching it by a factor of $3$, reflecting it across the $x$-axis, and shifting it $1$ unit right and $5$ units up. What is the $y$-intercept of $g(x)$?",
+    "options": [
+      "$\\left(0, \\frac{7}{2}\\right)$",
+      "$(0, 2)$",
+      "$\\left(0, -\\frac{1}{2}\\right)$",
+      "$(0, -1)$"
+    ],
+    "explanation": "The transformed equation is $g(x) = -3 \\cdot 2^{x - 1} + 5$. Substituting $x = 0$: $g(0) = -3 \\cdot 2^{-1} + 5 = -\\frac{3}{2} + 5 = \\frac{7}{2}$."
+  },
+  {
+    "id": 26,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Inverse Functions",
+    "tier": "Direct",
+    "question": "Find the inverse function $f^{-1}(x)$ for $f(x) = 4x - 12$.",
+    "options": [
+      "$f^{-1}(x) = \\frac{x + 12}{4}$",
+      "$f^{-1}(x) = \\frac{x - 12}{4}$",
+      "$f^{-1}(x) = 4x + 12$",
+      "$f^{-1}(x) = \\frac{1}{4x - 12}$"
+    ],
+    "explanation": "Swap $x$ and $y$: $x = 4y - 12 \\Rightarrow x + 12 = 4y \\Rightarrow y = \\frac{x + 12}{4}$."
+  },
+  {
+    "id": 27,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Inverse Functions",
+    "tier": "Direct",
+    "question": "Which statement accurately describes the graphical relationship between a function $f(x)$ and its inverse $f^{-1}(x)$?",
+    "options": [
+      "The graph of $f^{-1}(x)$ is a reflection of $f(x)$ across the line $y = x$.",
+      "The graph of $f^{-1}(x)$ is a reflection of $f(x)$ across the $y$-axis.",
+      "The graph of $f^{-1}(x)$ is a reflection of $f(x)$ across the origin.",
+      "Every function passes the Horizontal Line Test, so every inverse is also a function."
+    ],
+    "explanation": "Swapping $(x, y)$ coordinates to $(y, x)$ geometrically reflects the graph over the line $y = x$."
+  },
+  {
+    "id": 28,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Inverse Functions",
+    "tier": "Multilayered",
+    "question": "Find the inverse $g^{-1}(x)$ of the linear function $g(x) = -\\frac{2}{3}x + 6$.",
+    "options": [
+      "$g^{-1}(x) = -\\frac{3}{2}x + 9$",
+      "$g^{-1}(x) = -\\frac{3}{2}x - 9$",
+      "$g^{-1}(x) = \\frac{3}{2}x - 9$",
+      "$g^{-1}(x) = -\\frac{2}{3}x - 6$"
+    ],
+    "explanation": "Swap $x$ and $y$: $x = -\\frac{2}{3}y + 6 \\Rightarrow x - 6 = -\\frac{2}{3}y \\Rightarrow y = -\\frac{3}{2}(x - 6) = -\\frac{3}{2}x + 9$."
+  },
+  {
+    "id": 29,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Inverse Functions",
+    "tier": "Multilayered",
+    "question": "The graph of a linear function $f(x)$ passes through the points $(-2, 5)$ and $(4, -1)$. Which point must lie on the graph of $f^{-1}(x)$, and what is the slope of $f^{-1}(x)$?",
+    "options": [
+      "Point: $(5, -2)$, Slope: $-1$",
+      "Point: $(5, -2)$, Slope: $1$",
+      "Point: $(-2, 5)$, Slope: $-1$",
+      "Point: $(-1, 4)$, Slope: $2$"
+    ],
+    "explanation": "Swapping coordinates puts $(5, -2)$ and $(-1, 4)$ on $f^{-1}(x)$. The slope between $(5, -2)$ and $(-1, 4)$ is $\\frac{4 - (-2)}{-1 - 5} = \\frac{6}{-6} = -1$."
+  },
+  {
+    "id": 30,
+    "unit": 2,
+    "unitTitle": "Functions, Transformations & Inverses",
+    "topic": "Inverse Functions",
+    "tier": "Combined Skills",
+    "question": "Let $f(x) = 3x - 5$ and $g(x) = \\frac{x + 1}{2}$. Evaluate $(f^{-1} \\circ g)(7)$, which is $f^{-1}(g(7))$.",
+    "options": [
+      "$3$",
+      "$7$",
+      "$\\frac{5}{2}$",
+      "$12$"
+    ],
+    "explanation": "First find $g(7) = \\frac{7 + 1}{2} = 4$. Since $f^{-1}(x) = \\frac{x + 5}{3}$, we evaluate $f^{-1}(4) = \\frac{4 + 5}{3} = 3$."
+  },
+  {
+    "id": 31,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Linear Functions Review",
+    "tier": "Direct",
+    "question": "Find the slope of the line passing through the points $(-3, 7)$ and $(5, -9)$.",
+    "options": [
+      "$-2$",
+      "$-\\frac{1}{2}$",
+      "$2$",
+      "$-1$"
+    ],
+    "explanation": "$m = \\frac{-9 - 7}{5 - (-3)} = \\frac{-16}{8} = -2$."
+  },
+  {
+    "id": 32,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Linear Functions Review",
+    "tier": "Direct",
+    "question": "Which equation represents a horizontal line passing through the point $(4, -6)$?",
+    "options": [
+      "$y = -6$",
+      "$x = 4$",
+      "$y = 4x - 6$",
+      "$x = -6$"
+    ],
+    "explanation": "Horizontal lines have a slope of $0$ and take the form $y = c$, where $c$ is the constant $y$-coordinate ($-6$)."
+  },
+  {
+    "id": 33,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Linear Functions Review",
+    "tier": "Multilayered",
+    "question": "Write the equation in slope-intercept form, $f(x) = mx + b$, for the line passing through $(6, -1)$ and $(3, 5)$.",
+    "options": [
+      "$f(x) = -2x + 11$",
+      "$f(x) = -2x - 13$",
+      "$f(x) = -\\frac{1}{2}x + 2$",
+      "$f(x) = 2x - 13$"
+    ],
+    "explanation": "First find the slope: $m = \\frac{5 - (-1)}{3 - 6} = \\frac{6}{-3} = -2$. Substitute $(3, 5)$ into $y = -2x + b$: $5 = -2(3) + b \\Rightarrow b = 11$."
+  },
+  {
+    "id": 34,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Linear Functions Review",
+    "tier": "Multilayered",
+    "question": "A line has a slope of $\\frac{3}{4}$ and passes through the point $(-8, -2)$. At what coordinate does this line intersect the $x$-axis?",
+    "options": [
+      "$\\left(-\\frac{16}{3}, 0\\right)$",
+      "$(0, 4)$",
+      "$(-3, 0)$",
+      "$\\left(\\frac{16}{3}, 0\\right)$"
+    ],
+    "explanation": "Find the equation: $-2 = \\frac{3}{4}(-8) + b \\Rightarrow b = 4$, so $y = \\frac{3}{4}x + 4$. Set $y = 0$: $0 = \\frac{3}{4}x + 4 \\Rightarrow x = -\\frac{16}{3}$."
+  },
+  {
+    "id": 35,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Linear Functions Review",
+    "tier": "Combined Skills",
+    "question": "Line $L_1$ passes through $(2, -3)$ and $(4, 3)$. Line $L_2$ is perpendicular to $L_1$ and shares the same $y$-intercept as the line $2x + 3y = 12$. What is the equation of Line $L_2$?",
+    "options": [
+      "$y = -\\frac{1}{3}x + 4$",
+      "$y = 3x + 4$",
+      "$y = -\\frac{1}{3}x + 12$",
+      "$y = \\frac{1}{3}x + 4$"
+    ],
+    "explanation": "Slope of $L_1$ is $\\frac{3 - (-3)}{4 - 2} = 3$, so the perpendicular slope for $L_2$ is $-\\frac{1}{3}$. Setting $x = 0$ in $2x + 3y = 12$ gives $y = 4$. Thus, $y = -\\frac{1}{3}x + 4$."
+  },
+  {
+    "id": 36,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Solving Quadratic Equations",
+    "tier": "Direct",
+    "question": "Solve for $x$: $3(x - 4)^2 = 75$",
+    "options": [
+      "$x = 9$ and $x = -1$",
+      "$x = 9$ only",
+      "$x = 29$ and $x = -21$",
+      "$x = 1$ and $x = -9$"
+    ],
+    "explanation": "Divide by $3$: $(x - 4)^2 = 25$. Take the square root: $x - 4 = \\pm 5 \\Rightarrow x = 4 \\pm 5$, yielding $9$ and $-1$."
+  },
+  {
+    "id": 37,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Solving Quadratic Equations",
+    "tier": "Direct",
+    "question": "Find the roots of the quadratic equation: $x^2 + 3x - 28 = 0$",
+    "options": [
+      "$x = -7$ and $x = 4$",
+      "$x = 7$ and $x = -4$",
+      "$x = -14$ and $x = 2$",
+      "$x = 14$ and $x = -2$"
+    ],
+    "explanation": "Factoring gives $(x + 7)(x - 4) = 0$, so $x = -7$ or $x = 4$."
+  },
+  {
+    "id": 38,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Solving Quadratic Equations",
+    "tier": "Multilayered",
+    "question": "Solve for $x$: $2x^2 - 5x = 12$",
+    "options": [
+      "$x = -\\frac{3}{2}$ and $x = 4$",
+      "$x = \\frac{3}{2}$ and $x = -4$",
+      "$x = -3$ and $x = 4$",
+      "$x = \\frac{5 \\pm \\sqrt{73}}{4}$"
+    ],
+    "explanation": "Rewrite as $2x^2 - 5x - 12 = 0$. Factoring gives $(2x + 3)(x - 4) = 0$, so $x = -\\frac{3}{2}$ and $x = 4$."
+  },
+  {
+    "id": 39,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Solving Quadratic Equations",
+    "tier": "Multilayered",
+    "question": "Use the Quadratic Formula to find the exact solutions to $x^2 - 6x + 4 = 0$.",
+    "options": [
+      "$x = 3 \\pm \\sqrt{5}$",
+      "$x = 6 \\pm \\sqrt{20}$",
+      "$x = -3 \\pm \\sqrt{5}$",
+      "$x = 3 \\pm \\sqrt{13}$"
+    ],
+    "explanation": "$x = \\frac{6 \\pm \\sqrt{(-6)^2 - 4(1)(4)}}{2(1)} = \\frac{6 \\pm \\sqrt{20}}{2} = \\frac{6 \\pm 2\\sqrt{5}}{2} = 3 \\pm \\sqrt{5}$."
+  },
+  {
+    "id": 40,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Solving Quadratic Equations",
+    "tier": "Combined Skills",
+    "question": "A right triangle has legs of length $x\\text{ cm}$ and $(x + 7)\\text{ cm}$, and a hypotenuse of length $(x + 8)\\text{ cm}$. What is the perimeter of the triangle?",
+    "options": [
+      "$30\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$13\\text{ cm}$",
+      "$20\\text{ cm}$"
+    ],
+    "explanation": "Using $a^2 + b^2 = c^2$: $x^2 + (x + 7)^2 = (x + 8)^2 \\Rightarrow x^2 - 2x - 15 = 0 \\Rightarrow (x - 5)(x + 3) = 0$. Since $x > 0$, $x = 5$. The sides are $5$, $12$, and $13$, giving a perimeter of $30\\text{ cm}$."
+  },
+  {
+    "id": 41,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Graphing & Key Features of Quadratics",
+    "tier": "Direct",
+    "question": "Find the coordinates of the vertex of the parabola $f(x) = 2x^2 - 12x + 11$.",
+    "options": [
+      "$(3, -7)$",
+      "$(-3, 65)$",
+      "$(3, 11)$",
+      "$(6, 11)$"
+    ],
+    "explanation": "$x = -\\frac{b}{2a} = -\\frac{-12}{2(2)} = 3$. Then $f(3) = 2(3)^2 - 12(3) + 11 = 18 - 36 + 11 = -7$."
+  },
+  {
+    "id": 42,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Graphing & Key Features of Quadratics",
+    "tier": "Direct",
+    "question": "What is the axis of symmetry of the quadratic function $g(x) = -3(x + 4)(x - 2)$?",
+    "options": [
+      "$x = -1$",
+      "$x = 1$",
+      "$x = -2$",
+      "$x = 3$"
+    ],
+    "explanation": "The $x$-intercepts are $x = -4$ and $x = 2$. Averaging them gives the axis of symmetry: $x = \\frac{-4 + 2}{2} = -1$."
+  },
+  {
+    "id": 43,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Graphing & Key Features of Quadratics",
+    "tier": "Multilayered",
+    "question": "Determine the domain and range of the quadratic function $f(x) = -2(x - 1)(x - 5)$.",
+    "options": [
+      "Domain: $(-\\infty, \\infty)$, Range: $(-\\infty, 8]$",
+      "Domain: $(-\\infty, \\infty)$, Range: $[8, \\infty)$",
+      "Domain: $[1, 5]$, Range: $(-\\infty, 8]$",
+      "Domain: $(-\\infty, \\infty)$, Range: $(-\\infty, -10]$"
+    ],
+    "explanation": "The vertex $x$-value is $\\frac{1 + 5}{2} = 3$. Evaluating $f(3) = -2(3 - 1)(3 - 5) = 8$. Since $a = -2 < 0$, the parabola opens downward with a maximum at $y = 8$."
+  },
+  {
+    "id": 44,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Graphing & Key Features of Quadratics",
+    "tier": "Multilayered",
+    "question": "A quadratic function has $x$-intercepts at $(-3, 0)$ and $(7, 0)$, and a $y$-intercept at $(0, -42)$. What is the minimum value of this function?",
+    "options": [
+      "$-50$",
+      "$-42$",
+      "$2$",
+      "$-25$"
+    ],
+    "explanation": "Using $y = a(x + 3)(x - 7)$ and plugging in $(0, -42)$ gives $-42 = -21a \\Rightarrow a = 2$. The vertex occurs at $x = \\frac{-3 + 7}{2} = 2$, so $y_{\\min} = 2(5)(-5) = -50$."
+  },
+  {
+    "id": 45,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Graphing & Key Features of Quadratics",
+    "tier": "Combined Skills",
+    "question": "For the function $f(x) = x^2 + bx + c$, the axis of symmetry is $x = 4$ and the graph passes through $(1, -3)$. What is the $y$-intercept of $f(x)$?",
+    "options": [
+      "$(0, 4)$",
+      "$(0, -3)$",
+      "$(0, -8)$",
+      "$(0, 12)$"
+    ],
+    "explanation": "Since $x = -\\frac{b}{2(1)} = 4$, we get $b = -8$. Substituting $(1, -3)$ into $f(x) = x^2 - 8x + c$ gives $-3 = -7 + c \\Rightarrow c = 4$. Thus, the $y$-intercept is $(0, 4)$."
+  },
+  {
+    "id": 46,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Vertex Form & Converting Forms",
+    "tier": "Direct",
+    "question": "Which equation represents the parabola $y = x^2$ after a reflection over the $x$-axis, a vertical stretch by a factor of $3$, a shift $2$ units left, and a shift $5$ units up?",
+    "options": [
+      "$y = -3(x + 2)^2 + 5$",
+      "$y = -3(x - 2)^2 + 5$",
+      "$y = 3(x + 2)^2 - 5$",
+      "$y = -3(x + 5)^2 - 2$"
+    ],
+    "explanation": "In vertex form $y = a(x - h)^2 + k$, $a = -3$ (reflected and stretched by $3$), $h = -2$ (left $2$), and $k = 5$ (up $5$)."
+  },
+  {
+    "id": 47,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Vertex Form & Converting Forms",
+    "tier": "Direct",
+    "question": "Convert the vertex form equation $y = 2(x - 3)^2 - 7$ into standard form $y = ax^2 + bx + c$.",
+    "options": [
+      "$y = 2x^2 - 12x + 11$",
+      "$y = 2x^2 - 6x + 11$",
+      "$y = 2x^2 - 12x - 25$",
+      "$y = 4x^2 - 24x + 29$"
+    ],
+    "explanation": "Expand $(x - 3)^2$ first: $2(x^2 - 6x + 9) - 7 = 2x^2 - 12x + 18 - 7 = 2x^2 - 12x + 11$."
+  },
+  {
+    "id": 48,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Vertex Form & Converting Forms",
+    "tier": "Multilayered",
+    "question": "Convert the standard form equation $y = -3x^2 - 12x + 5$ into vertex form $y = a(x - h)^2 + k$.",
+    "options": [
+      "$y = -3(x + 2)^2 + 17$",
+      "$y = -3(x - 2)^2 + 17$",
+      "$y = -3(x + 2)^2 - 7$",
+      "$y = -3(x + 4)^2 + 5$"
+    ],
+    "explanation": "Find the vertex: $h = -\\frac{-12}{2(-3)} = -2$, and $k = -3(-2)^2 - 12(-2) + 5 = 17$. With $a = -3$, vertex form is $y = -3(x + 2)^2 + 17$."
+  },
+  {
+    "id": 49,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Vertex Form & Converting Forms",
+    "tier": "Multilayered",
+    "question": "A parabola has its vertex at $(4, -3)$ and passes through the point $(6, 5)$. Write its equation in **standard form**.",
+    "options": [
+      "$y = 2x^2 - 16x + 29$",
+      "$y = 2(x - 4)^2 - 3$",
+      "$y = 2x^2 + 16x + 29$",
+      "$y = -2x^2 + 16x - 35$"
+    ],
+    "explanation": "Start with $y = a(x - 4)^2 - 3$. Plug in $(6, 5)$: $5 = 4a - 3 \\Rightarrow a = 2$. Expand $y = 2(x - 4)^2 - 3 = 2x^2 - 16x + 29$."
+  },
+  {
+    "id": 50,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Vertex Form & Converting Forms",
+    "tier": "Combined Skills",
+    "question": "A quadratic function in factored form is given by $f(x) = -2(x + 1)(x - 5)$. What is the equivalent equation in **vertex form**?",
+    "options": [
+      "$f(x) = -2(x - 2)^2 + 18$",
+      "$f(x) = -2(x + 2)^2 + 18$",
+      "$f(x) = -2(x - 2)^2 - 18$",
+      "$f(x) = 2(x - 2)^2 + 18$"
+    ],
+    "explanation": "The vertex $x$-coordinate is $h = \\frac{-1 + 5}{2} = 2$. Plugging $x = 2$ into the equation gives $k = -2(3)(-3) = 18$. Keeping $a = -2$, vertex form is $f(x) = -2(x - 2)^2 + 18$."
+  },
+  {
+    "id": 51,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Systems & Modeling with Quadratics",
+    "tier": "Direct",
+    "question": "Find the points of intersection between the parabola $y = x^2 - 4x + 3$ and the line $y = x - 1$.",
+    "options": [
+      "$(1, 0)$ and $(4, 3)$",
+      "$(-1, -2)$ and $(-4, -5)$",
+      "$(1, 2)$ and $(4, 5)$",
+      "$(2, 1)$ and $(3, 2)$"
+    ],
+    "explanation": "Set equal: $x^2 - 4x + 3 = x - 1 \\Rightarrow x^2 - 5x + 4 = 0 \\Rightarrow (x - 1)(x - 4) = 0$. Plugging into $y = x - 1$ gives $(1, 0)$ and $(4, 3)$."
+  },
+  {
+    "id": 52,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Systems & Modeling with Quadratics",
+    "tier": "Direct",
+    "question": "A ball is launched upward from a platform, and its height $h$ (in meters) after $t$ seconds is modeled by $h(t) = -5t^2 + 20t + 25$. What is the maximum height reached by the ball?",
+    "options": [
+      "$45\\text{ meters}$",
+      "$2\\text{ meters}$",
+      "$25\\text{ meters}$",
+      "$5\\text{ meters}$"
+    ],
+    "explanation": "Maximum height occurs at $t = -\\frac{20}{2(-5)} = 2\\text{ seconds}$. Substituting $t = 2$ gives $h(2) = -5(4) + 20(2) + 25 = 45\\text{ meters}$."
+  },
+  {
+    "id": 53,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Systems & Modeling with Quadratics",
+    "tier": "Multilayered",
+    "question": "How many times do the parabolas $y = 2x^2 - 3x + 4$ and $y = -x^2 + 3x + 1$ intersect?",
+    "options": [
+      "$1$ intersection point",
+      "$2$ intersection points",
+      "$0$ intersection points",
+      "Infinitely many intersection points"
+    ],
+    "explanation": "Set equal: $2x^2 - 3x + 4 = -x^2 + 3x + 1 \\Rightarrow 3x^2 - 6x + 3 = 0 \\Rightarrow 3(x - 1)^2 = 0$. There is one repeated solution at $(1, 3)$."
+  },
+  {
+    "id": 54,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Systems & Modeling with Quadratics",
+    "tier": "Multilayered",
+    "question": "A farmer uses $60\\text{ meters}$ of fencing to enclose a rectangular pen against a barn wall, so fencing is only needed on three sides (two widths $w$ and one length $l$). What is the maximum possible area of the pen?",
+    "options": [
+      "$450\\text{ m}^2$",
+      "$225\\text{ m}^2$",
+      "$900\\text{ m}^2$",
+      "$300\\text{ m}^2$"
+    ],
+    "explanation": "Since $2w + l = 60$, $A(w) = w(60 - 2w) = -2w^2 + 60w$. The vertex occurs at $w = 15\\text{ m}$, giving $l = 30\\text{ m}$ and $A_{\\max} = 450\\text{ m}^2$."
+  },
+  {
+    "id": 55,
+    "unit": 3,
+    "unitTitle": "Linear & Quadratic Functions",
+    "topic": "Systems & Modeling with Quadratics",
+    "tier": "Combined Skills",
+    "question": "A drone's flight path is modeled by $y = -x^2 + 8x + 2$, while a laser beam follows the linear path $y = 2x + k$. For what value of $k$ will the laser beam intersect the drone's path at **exactly one** point?",
+    "options": [
+      "$k = 11$",
+      "$k = 2$",
+      "$k = -7$",
+      "$k = 9$"
+    ],
+    "explanation": "Set equal: $-x^2 + 8x + 2 = 2x + k \\Rightarrow x^2 - 6x + (k - 2) = 0$. Set discriminant to zero: $(-6)^2 - 4(1)(k - 2) = 0 \\Rightarrow 44 - 4k = 0 \\Rightarrow k = 11$."
+  },
+  {
+    "id": 56,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponent Rules & Rational Exponents",
+    "tier": "Direct",
+    "question": "Simplify completely using only positive exponents: $\\frac{12x^4y^{-2}}{4x^{-3}y^5}$",
+    "options": [
+      "$\\frac{3x^7}{y^7}$",
+      "$\\frac{3x}{y^7}$",
+      "$\\frac{8x^7}{y^3}$",
+      "$\\frac{3x^7}{y^3}$"
+    ],
+    "explanation": "Divide coefficients ($\\frac{12}{4} = 3$), then subtract exponents: $x^{4 - (-3)} = x^7$ and $y^{-2 - 5} = y^{-7} = \\frac{1}{y^7}$."
+  },
+  {
+    "id": 57,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponent Rules & Rational Exponents",
+    "tier": "Direct",
+    "question": "Rewrite the radical expression $\\sqrt[4]{x^3}$ using rational exponents, and evaluate $27^{2/3}$.",
+    "options": [
+      "$x^{3/4}$ and $9$",
+      "$x^{4/3}$ and $9$",
+      "$x^{3/4}$ and $18$",
+      "$x^{12}$ and $81$"
+    ],
+    "explanation": "$\\sqrt[n]{x^m} = x^{m/n}$, so $\\sqrt[4]{x^3} = x^{3/4}$. For $27^{2/3}$, $(\\sqrt[3]{27})^2 = 3^2 = 9$."
+  },
+  {
+    "id": 58,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponent Rules & Rational Exponents",
+    "tier": "Multilayered",
+    "question": "Simplify completely with positive exponents: $\\left(\\frac{2a^{-2}b^3}{a^4b^{-1}}\\right)^{-2}$",
+    "options": [
+      "$\\frac{a^{12}}{4b^8}$",
+      "$\\frac{4a^{12}}{b^8}$",
+      "$\\frac{a^4}{4b^4}$",
+      "$-\\frac{4a^{12}}{b^8}$"
+    ],
+    "explanation": "Simplify inside first: $\\frac{2b^4}{a^6}$. Raise to the $-2$ power (flip and square): $\\left(\\frac{a^6}{2b^4}\\right)^2 = \\frac{a^{12}}{4b^8}$."
+  },
+  {
+    "id": 59,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponent Rules & Rational Exponents",
+    "tier": "Multilayered",
+    "question": "Simplify the expression into a single rational power of $x$: $\\frac{x^{1/2} \\cdot \\sqrt[3]{x^2}}{x^{-1/6}}$",
+    "options": [
+      "$x^{4/3}$",
+      "$x$",
+      "$x^{2/3}$",
+      "$x^{5/6}$"
+    ],
+    "explanation": "Convert $\\sqrt[3]{x^2} = x^{2/3}$. Combine exponents: $\\frac{1}{2} + \\frac{2}{3} - \\left(-\\frac{1}{6}\\right) = \\frac{8}{6} = \\frac{4}{3}$."
+  },
+  {
+    "id": 60,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponent Rules & Rational Exponents",
+    "tier": "Combined Skills",
+    "question": "Simplify completely: $\\left(\\frac{16x^8y^{-4}}{81x^{-4}y^8}\\right)^{3/4}$",
+    "options": [
+      "$\\frac{8x^9}{27y^9}$",
+      "$\\frac{8x^3}{27y^3}$",
+      "$\\frac{12x^9}{27y^9}$",
+      "$\\frac{8x^3}{27y^9}$"
+    ],
+    "explanation": "Simplify inside: $\\frac{16x^{12}}{81y^{12}}$. Apply the $\\frac{3}{4}$ power to each factor: $16^{3/4} = 8$, $81^{3/4} = 27$, $(x^{12})^{3/4} = x^9$, and $(y^{12})^{3/4} = y^9$."
+  },
+  {
+    "id": 61,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Radical Operations",
+    "tier": "Direct",
+    "question": "Simplify and combine like radicals: $3\\sqrt{48} - 2\\sqrt{27} + \\sqrt{12}$",
+    "options": [
+      "$8\\sqrt{3}$",
+      "$4\\sqrt{3}$",
+      "$10\\sqrt{3}$",
+      "$2\\sqrt{33}$"
+    ],
+    "explanation": "$3(4\\sqrt{3}) - 2(3\\sqrt{3}) + 2\\sqrt{3} = 12\\sqrt{3} - 6\\sqrt{3} + 2\\sqrt{3} = 8\\sqrt{3}$."
+  },
+  {
+    "id": 62,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Radical Operations",
+    "tier": "Direct",
+    "question": "Rationalize the denominator and simplify: $\\frac{10}{\\sqrt{5}}$",
+    "options": [
+      "$2\\sqrt{5}$",
+      "$5\\sqrt{5}$",
+      "$\\frac{\\sqrt{5}}{2}$",
+      "$10\\sqrt{5}$"
+    ],
+    "explanation": "Multiply numerator and denominator by $\\sqrt{5}$: $\\frac{10\\sqrt{5}}{5} = 2\\sqrt{5}$."
+  },
+  {
+    "id": 63,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Radical Operations",
+    "tier": "Multilayered",
+    "question": "Expand and simplify: $(3\\sqrt{2} - 4)(2\\sqrt{2} + 5)$",
+    "options": [
+      "$-8 + 7\\sqrt{2}$",
+      "$12 + 7\\sqrt{2}$",
+      "$-8 - 7\\sqrt{2}$",
+      "$26 + 7\\sqrt{2}$"
+    ],
+    "explanation": "$(3\\sqrt{2})(2\\sqrt{2}) + 15\\sqrt{2} - 8\\sqrt{2} - 20 = 12 + 7\\sqrt{2} - 20 = -8 + 7\\sqrt{2}$."
+  },
+  {
+    "id": 64,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Radical Operations",
+    "tier": "Multilayered",
+    "question": "Rationalize the binomial denominator and simplify completely: $\\frac{12}{4 - \\sqrt{10}}$",
+    "options": [
+      "$8 + 2\\sqrt{10}$",
+      "$8 - 2\\sqrt{10}$",
+      "$2 + \\frac{\\sqrt{10}}{2}$",
+      "$16 + 4\\sqrt{10}$"
+    ],
+    "explanation": "Multiply by the conjugate $\\frac{4 + \\sqrt{10}}{4 + \\sqrt{10}}$: $\\frac{12(4 + \\sqrt{10})}{16 - 10} = \\frac{12(4 + \\sqrt{10})}{6} = 8 + 2\\sqrt{10}$."
+  },
+  {
+    "id": 65,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Radical Operations",
+    "tier": "Combined Skills",
+    "question": "A rectangle has an area of $(14 + 4\\sqrt{6})\\text{ cm}^2$ and a width of $(2 + \\sqrt{6})\\text{ cm}$. What is the **length** of the rectangle in simplest radical form?",
+    "options": [
+      "$3\\sqrt{6} - 2$",
+      "$2 - 3\\sqrt{6}$",
+      "$11$",
+      "$26 - 3\\sqrt{6}$"
+    ],
+    "explanation": "$\\text{Length} = \\frac{14 + 4\\sqrt{6}}{2 + \\sqrt{6}} \\cdot \\frac{2 - \\sqrt{6}}{2 - \\sqrt{6}} = \\frac{4 - 6\\sqrt{6}}{-2} = 3\\sqrt{6} - 2$."
+  },
+  {
+    "id": 66,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Rational Expressions (Algebraic Fractions)",
+    "tier": "Direct",
+    "question": "Evaluate and simplify completely: $\\frac{3}{4} - \\frac{5}{6} \\div \\frac{10}{9}$",
+    "options": [
+      "$0$",
+      "$-\\frac{3}{40}$",
+      "$-\\frac{3}{32}$",
+      "$\\frac{3}{2}$"
+    ],
+    "explanation": "Follow order of operations: $\\frac{5}{6} \\div \\frac{10}{9} = \\frac{5}{6} \\cdot \\frac{9}{10} = \\frac{3}{4}$. Then $\\frac{3}{4} - \\frac{3}{4} = 0$."
+  },
+  {
+    "id": 67,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Rational Expressions (Algebraic Fractions)",
+    "tier": "Direct",
+    "question": "Simplify the monomial algebraic fraction: $\\frac{18x^5y^2}{24x^2y^6}$",
+    "options": [
+      "$\\frac{3x^3}{4y^4}$",
+      "$\\frac{3x^7}{4y^8}$",
+      "$\\frac{4x^3}{3y^4}$",
+      "$\\frac{3y^4}{4x^3}$"
+    ],
+    "explanation": "Reduce $\\frac{18}{24} = \\frac{3}{4}$ and cancel common variable factors: $\\frac{x^5}{x^2} = x^3$ and $\\frac{y^2}{y^6} = \\frac{1}{y^4}$."
+  },
+  {
+    "id": 68,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Rational Expressions (Algebraic Fractions)",
+    "tier": "Multilayered",
+    "question": "Simplify completely: $\\frac{x^2 - 9}{x^2 + 5x + 6}$",
+    "options": [
+      "$\\frac{x - 3}{x + 2}$",
+      "$\\frac{x + 3}{x + 2}$",
+      "$-\\frac{9}{5x + 6}$",
+      "$\\frac{x - 3}{x - 2}$"
+    ],
+    "explanation": "Factor numerator and denominator: $\\frac{(x - 3)(x + 3)}{(x + 2)(x + 3)}$. Cancel $(x + 3)$ to get $\\frac{x - 3}{x + 2}$."
+  },
+  {
+    "id": 69,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Rational Expressions (Algebraic Fractions)",
+    "tier": "Multilayered",
+    "question": "Multiply and simplify completely: $\\frac{2x^2 - 8}{x^2 - 4x + 4} \\cdot \\frac{x - 2}{4x + 8}$",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{x + 2}{2(x - 2)}$",
+      "$2$",
+      "$\\frac{x - 2}{2}$"
+    ],
+    "explanation": "Factor every part: $\\frac{2(x - 2)(x + 2)}{(x - 2)^2} \\cdot \\frac{x - 2}{4(x + 2)}$. Both $(x - 2)$ factors and $(x + 2)$ cancel completely, leaving $\\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "id": 70,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Rational Expressions (Algebraic Fractions)",
+    "tier": "Combined Skills",
+    "question": "Divide and simplify completely: $\\frac{3x^2 - 11x - 4}{x^2 - 16} \\div \\frac{3x^2 + 4x + 1}{x^2 + 5x + 4}$",
+    "options": [
+      "$1$",
+      "$\\frac{x - 4}{x + 4}$",
+      "$\\frac{3x + 1}{x + 1}$",
+      "$\\frac{x + 1}{x - 4}$"
+    ],
+    "explanation": "Flip the second fraction and factor all four quadratics: $\\frac{(3x + 1)(x - 4)}{(x - 4)(x + 4)} \\cdot \\frac{(x + 4)(x + 1)}{(3x + 1)(x + 1)}$. Every binomial factor cancels, simplifying to $1$."
+  },
+  {
+    "id": 71,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Equations (Common Base & Algebraic Solving)",
+    "tier": "Direct",
+    "question": "Solve for $x$: $3^{2x - 1} = 81$",
+    "options": [
+      "$x = \\frac{5}{2}$",
+      "$x = 14$",
+      "$x = 2$",
+      "$x = \\frac{3}{2}$"
+    ],
+    "explanation": "Rewrite $81 = 3^4$: $3^{2x - 1} = 3^4 \\Rightarrow 2x - 1 = 4 \\Rightarrow x = \\frac{5}{2}$."
+  },
+  {
+    "id": 72,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Equations (Common Base & Algebraic Solving)",
+    "tier": "Direct",
+    "question": "Solve for $x$: $5^{x + 3} = \\frac{1}{25}$",
+    "options": [
+      "$x = -5$",
+      "$x = -1$",
+      "$x = 5$",
+      "$x = -28$"
+    ],
+    "explanation": "Rewrite $\\frac{1}{25} = 5^{-2}$: $5^{x + 3} = 5^{-2} \\Rightarrow x + 3 = -2 \\Rightarrow x = -5$."
+  },
+  {
+    "id": 73,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Equations (Common Base & Algebraic Solving)",
+    "tier": "Multilayered",
+    "question": "Solve for $x$: $8^{x - 1} = 4^{2x + 3}$",
+    "options": [
+      "$x = -9$",
+      "$x = -4$",
+      "$x = 3$",
+      "$x = -3$"
+    ],
+    "explanation": "Express both sides with base $2$: $(2^3)^{x - 1} = (2^2)^{2x + 3} \\Rightarrow 3x - 3 = 4x + 6 \\Rightarrow x = -9$."
+  },
+  {
+    "id": 74,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Equations (Common Base & Algebraic Solving)",
+    "tier": "Multilayered",
+    "question": "Solve for $x$: $3^x \\cdot 9^{x - 2} = 27^2$",
+    "options": [
+      "$x = \\frac{10}{3}$",
+      "$x = 4$",
+      "$x = \\frac{8}{3}$",
+      "$x = 2$"
+    ],
+    "explanation": "Rewrite in base $3$: $3^x \\cdot 3^{2x - 4} = 3^6 \\Rightarrow 3^{3x - 4} = 3^6 \\Rightarrow 3x - 4 = 6 \\Rightarrow x = \\frac{10}{3}$."
+  },
+  {
+    "id": 75,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Equations (Common Base & Algebraic Solving)",
+    "tier": "Combined Skills",
+    "question": "Find all values of $x$ that satisfy the equation: $2^{x^2 - 24} = 4^x$",
+    "options": [
+      "$x = 6$ and $x = -4$",
+      "$x = -6$ and $x = 4$",
+      "$x = 12$ and $x = -2$",
+      "$x = 6$ only"
+    ],
+    "explanation": "Rewrite $4^x = 2^{2x}$. Equating exponents gives $x^2 - 24 = 2x \\Rightarrow x^2 - 2x - 24 = 0 \\Rightarrow (x - 6)(x + 4) = 0$, so $x = 6$ and $x = -4$."
+  },
+  {
+    "id": 76,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Growth, Decay & Compound Interest",
+    "tier": "Direct",
+    "question": "A rare comic book is currently worth $\\$250$ and increases in value by $8\\%$ each year. Which function models its value $V(t)$ after $t$ years?",
+    "options": [
+      "$V(t) = 250(1.08)^t$",
+      "$V(t) = 250(0.08)^t$",
+      "$V(t) = 250(1.8)^t$",
+      "$V(t) = 250(0.92)^t$"
+    ],
+    "explanation": "For exponential growth at rate $r = 0.08$, the growth factor is $b = 1 + r = 1.08$."
+  },
+  {
+    "id": 77,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Growth, Decay & Compound Interest",
+    "tier": "Direct",
+    "question": "A car purchased for $\\$28,000$ depreciates in value by $14\\%$ per year. What is the decay factor $b$ of the exponential model, and what will the car be worth after $1$ year?",
+    "options": [
+      "$b = 0.86$; Value $= \\$24,080$",
+      "$b = 0.14$; Value $= \\$3,920$",
+      "$b = 1.14$; Value $= \\$31,920$",
+      "$b = 0.86$; Value $= \\$27,986$"
+    ],
+    "explanation": "For decay at $r = 0.14$, $b = 1 - 0.14 = 0.86$. After $1$ year, $28000(0.86) = \\$24,080$."
+  },
+  {
+    "id": 78,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Growth, Decay & Compound Interest",
+    "tier": "Multilayered",
+    "question": "You invest $\\$4,000$ in a savings account paying an annual interest rate of $6\\%$, compounded **quarterly**. Using $A = P\\left(1 + \\frac{r}{n}\\right)^{nt}$, which expression gives the account balance after $5$ years?",
+    "options": [
+      "$4000(1.015)^{20}$",
+      "$4000(1.06)^{20}$",
+      "$4000(1.015)^5$",
+      "$4000(1.24)^{20}$"
+    ],
+    "explanation": "With $P = 4000$, $r = 0.06$, $n = 4$ (quarterly), and $t = 5$: $\\frac{r}{n} = 0.015$ and $nt = 20$, giving $4000(1.015)^{20}$."
+  },
+  {
+    "id": 79,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Growth, Decay & Compound Interest",
+    "tier": "Multilayered",
+    "question": "An exponential function of the form $f(x) = a \\cdot b^x$ passes through the points $(0, 5)$ and $(3, 40)$. What is the value of $f(5)$?",
+    "options": [
+      "$160$",
+      "$80$",
+      "$320$",
+      "$65$"
+    ],
+    "explanation": "From $(0, 5)$, $a = 5$. Substitute $(3, 40)$ into $f(x) = 5 \\cdot b^x$: $40 = 5b^3 \\Rightarrow b^3 = 8 \\Rightarrow b = 2$. Then $f(5) = 5(2)^5 = 160$."
+  },
+  {
+    "id": 80,
+    "unit": 4,
+    "unitTitle": "Exponents, Radicals & Rationals",
+    "topic": "Exponential Growth, Decay & Compound Interest",
+    "tier": "Combined Skills",
+    "question": "A bacterial culture starts with $120$ bacteria and doubles every $3$ hours, modeled by $P(t) = 120(2)^{t/3}$. Another culture starts with $960$ bacteria and halves every $3$ hours, modeled by $Q(t) = 960\\left(\\frac{1}{2}\\right)^{t/3}$. After how many hours $t$ will the two cultures have the **exact same population**?",
+    "options": [
+      "$t = 4.5\\text{ hours}$",
+      "$t = 3\\text{ hours}$",
+      "$t = 9\\text{ hours}$",
+      "$t = 6\\text{ hours}$"
+    ],
+    "explanation": "Set $120(2)^{t/3} = 960(2)^{-t/3} \\Rightarrow 2^{t/3} = 8 \\cdot 2^{-t/3} = 2^{3 - t/3}$. Equating exponents: $\\frac{t}{3} = 3 - \\frac{t}{3} \\Rightarrow \\frac{2t}{3} = 3 \\Rightarrow t = 4.5\\text{ hours}$."
+  }
+]

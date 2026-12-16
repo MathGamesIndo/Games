@@ -1,0 +1,6 @@
+{
+  "name": "SEMESTER SHOWDOWN: PAK SLADEK'S DOJO",
+  "description": "A retro 16-bit SNES arcade fighting math review game where students battle Pak Sladek across Semester 1 algebra, functions, quadratics, exponents, and radicals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
